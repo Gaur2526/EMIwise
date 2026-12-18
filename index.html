@@ -10,6 +10,20 @@
     <meta property="og:type" content="website" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <title>EMIwise: EMI Calculator for Loans in India</title>
+    <script>
+      (() => {
+        let theme = 'system';
+        try {
+          const saved = localStorage.getItem('emiwise-theme');
+          if (saved === 'light' || saved === 'dark' || saved === 'system') theme = saved;
+        } catch {}
+        const resolved = theme === 'system'
+          ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+          : theme;
+        document.documentElement.dataset.theme = resolved;
+        document.querySelector('meta[name="theme-color"]')?.setAttribute('content', resolved === 'dark' ? '#0B1020' : '#4F46E5');
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>
