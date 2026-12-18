@@ -13,7 +13,7 @@ A small, reusable React and TypeScript loan EMI calculator with a Vite demo. It 
 
 ## Design
 
-The EMIwise interface uses a soft indigo and sky gradient, translucent glass panels, touch-friendly synced sliders, animated tenure pills, and a stroked SVG donut to make the principal and interest split easier to scan. The EMI count-up respects reduced-motion preferences, and the page follows the system color scheme. The header logo pairs an indigo-to-sky badge and white donut mark with the EMIwise wordmark; a matching SVG favicon is included.
+The EMIwise interface uses a soft indigo and sky gradient, translucent glass panels, touch-friendly synced sliders, animated tenure pills, and a stroked SVG donut to make the principal and interest split easier to scan. The EMI count-up respects reduced-motion preferences, and the page follows the system color scheme. The header logo pairs an indigo-to-sky badge and white donut mark with the EMIwise wordmark; a matching SVG favicon is included. Typography uses SF Pro on Apple devices, with Inter as the fallback elsewhere.
 
 ## Theme
 
