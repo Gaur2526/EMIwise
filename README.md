@@ -56,7 +56,3 @@ The component also exports `EmiCalculatorProps`; the pure `calculateEmi` functio
 ## Calculation and validation
 
 `calculateEmi` has no React dependency and computes in O(1) time and space. It throws `RangeError` for invalid values. The UI requires a positive finite principal up to 1,000,000,000, a finite annual rate from 0 through 100%, and a positive whole-number tenure that converts to 1–360 months. Empty, nonnumeric, and non-finite values are rejected.
-
-## Screenshot
-
-_Screenshot placeholder: add a screenshot of the demo here._
