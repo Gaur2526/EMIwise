@@ -1,15 +1,17 @@
 import EmiCalculator from './components/EmiCalculator';
+import Logo from './components/Logo';
 
 export default function App() {
   return (
-    <main className="demo-shell">
-      <div className="demo-heading">
-        <span className="eyebrow">PLAN WITH CONFIDENCE</span>
-        <h1>Know your monthly commitment.</h1>
-        <p>Explore your loan options with a clear, simple estimate.</p>
-      </div>
+    <main className="page-shell" id="top">
+      <header className="site-header"><Logo /><span className="header-note">A clearer way to plan</span></header>
+      <section className="hero-copy">
+        <span className="eyebrow"><i /> SMARTER LOAN PLANNING</span>
+        <h1>Make room for<br /><span>what matters.</span></h1>
+        <p>Your monthly picture, made beautifully clear.</p>
+      </section>
       <EmiCalculator />
-      <p className="demo-footnote">Estimates are for planning purposes and may differ from lender terms.</p>
+      <footer className="page-footer"><span>Made for confident decisions.</span><span>Estimates are for planning and may differ from lender terms.</span></footer>
     </main>
   );
 }

@@ -1,12 +1,56 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
 
-:root { font-family: 'DM Sans', sans-serif; color: #182943; background: #f6f8fc; font-synthesis: none; text-rendering: optimizeLegibility; }
+:root {
+  font-family: 'DM Sans', sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --indigo: #4f46e5;
+  --sky: #0ea5e9;
+  --emerald: #059669;
+  --ink: #192443;
+  --muted: #78839e;
+  --line: #58699525;
+  --glass: #ffffffbb;
+  --glass-border: #ffffffd6;
+  --input-bg: #ffffffb5;
+  --result-start: #ffffff95;
+  --result-end: #edf6ff8c;
+  --track: #6b7aa21d;
+  --total-bg: #ecfdf580;
+  color: var(--ink);
+  background: #f5f4ff;
+}
 * { box-sizing: border-box; }
-body { margin: 0; min-width: 320px; min-height: 100vh; }
+html { min-width: 320px; min-height: 100%; background: #f5f4ff; }
+body { min-width: 320px; min-height: 100vh; margin: 0; background: radial-gradient(ellipse at 12% 4%, #dcd9ff 0, transparent 38%), radial-gradient(ellipse at 88% 24%, #c9efff 0, transparent 38%), linear-gradient(145deg, #f8f7ff 10%, #edf7ff 58%, #f4f7ff); }
 button, input { font: inherit; }
-.demo-shell { width: min(100% - 32px, 1000px); margin: 0 auto; padding: 66px 0 40px; }
-.demo-heading { margin: 0 auto 32px; text-align: center; }
-.eyebrow { color: #5478b8; font-size: 11px; letter-spacing: .16em; font-weight: 700; }
-.demo-heading h1 { margin: 12px 0 9px; font: 800 clamp(28px, 5vw, 42px)/1.15 'Manrope', sans-serif; letter-spacing: -.045em; }
-.demo-heading p, .demo-footnote { margin: 0; color: #718098; font-size: 15px; }
-.demo-footnote { margin: 20px auto 0; max-width: 600px; text-align: center; font-size: 12px; }
+.page-shell { width: min(100% - 40px, 1050px); margin: 0 auto; padding: 27px 0 25px; }
+.site-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 43px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; }
+.brand-mark { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 13px; color: #fff; background: linear-gradient(140deg, var(--indigo), var(--sky)); box-shadow: 0 7px 16px #4f46e538; }
+.brand-mark svg { width: 31px; height: 31px; }
+.brand-name { font: 800 20px 'Manrope', sans-serif; letter-spacing: -.055em; }
+.brand-name span { font-weight: 500; }
+.header-note { color: var(--muted); font-size: 11px; }
+.hero-copy { margin: 0 auto 27px; text-align: center; }
+.eyebrow { display: inline-flex; align-items: center; gap: 7px; color: var(--indigo); font-size: 9px; font-weight: 800; letter-spacing: .18em; }
+.eyebrow i { width: 6px; height: 6px; border-radius: 50%; background: var(--sky); box-shadow: 0 0 0 4px #0ea5e91c; }
+.hero-copy h1 { margin: 11px 0 8px; color: var(--ink); font: 800 clamp(32px, 5vw, 48px)/1.05 'Manrope', sans-serif; letter-spacing: -.065em; }
+.hero-copy h1 span { color: var(--indigo); background: linear-gradient(90deg, var(--indigo), var(--sky)); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+.hero-copy p { margin: 0; color: var(--muted); font-size: 13px; }
+.page-footer { display: flex; justify-content: space-between; gap: 16px; margin-top: 18px; color: var(--muted); font-size: 10px; }
+@media (prefers-color-scheme: dark) {
+  :root { --ink: #e8edff; --muted: #a0acc8; --line: #a9b8e02c; --glass: #101a34c9; --glass-border: #b8c6ff2c; --input-bg: #111b36a8; --result-start: #14204099; --result-end: #102c48a8; --track: #d9e7ff27; --total-bg: #064e3b4c; }
+  html { background: #0a1024; }
+  body { background: radial-gradient(ellipse at 12% 4%, #28225c 0, transparent 40%), radial-gradient(ellipse at 88% 24%, #123c58 0, transparent 40%), linear-gradient(145deg, #10142d 10%, #101d34 58%, #12182d); }
+  .preset, .toggle { background-color: #101a34a8; }
+  .toggleHighlight, .preset:hover { background-color: #202c4b; }
+  .statTile { background-color: #111c36a8; }
+  .sparkle, .placeholderIcon { background-color: #111c36b5; }
+}
+@media (max-width: 600px) {
+  .page-shell { width: min(100% - 26px, 1050px); padding-top: 18px; }
+  .site-header { margin-bottom: 30px; }
+  .hero-copy { margin-bottom: 23px; }
+  .page-footer { flex-direction: column; gap: 5px; text-align: center; }
+}

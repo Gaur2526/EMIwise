@@ -15,7 +15,7 @@ describe('EmiCalculator', () => {
   it('updates results and calls back with calculated values', async () => {
     const onCalculate = vi.fn();
     render(<EmiCalculator defaultAmount={120_000} defaultRate={0} defaultTenureMonths={12} onCalculate={onCalculate} />);
-    expect(await screen.findByText('₹10,000.00', { exact: false })).toBeInTheDocument();
+    expect(await screen.findByText('₹10,000.00', { exact: false }, { timeout: 2000 })).toBeInTheDocument();
     expect(onCalculate).toHaveBeenCalledWith(expect.objectContaining({ monthlyEmi: 10_000, totalInterest: 0 }));
     fireEvent.change(screen.getAllByLabelText('Annual interest rate')[1], { target: { value: '12' } });
     await waitFor(() => expect(onCalculate).toHaveBeenLastCalledWith(expect.objectContaining({ annualRatePercent: 12 })));

@@ -11,6 +11,10 @@ A small, reusable React and TypeScript loan EMI calculator with a Vite demo. It 
 - Accessible labels, error descriptions, focus styles, and responsive layout
 - Live calculation debounced by 200 ms
 
+## Design
+
+The EMIwise interface uses a soft indigo and sky gradient, translucent glass panels, touch-friendly synced sliders, animated tenure pills, and a stroked SVG donut to make the principal and interest split easier to scan. The EMI count-up respects reduced-motion preferences, and the page follows the system color scheme. The header logo pairs an indigo-to-sky badge and white donut mark with the EMIwise wordmark; a matching SVG favicon is included.
+
 ## Formula
 
 For principal `P`, monthly rate `r = annual rate / 12 / 100`, and `n` months, EMI is `P × r × (1 + r)^n / ((1 + r)^n − 1)`. At 0% interest, EMI is `P / n`. Total payable is the unrounded EMI multiplied by `n`, and total interest is total payable minus principal; values are rounded only for display.
